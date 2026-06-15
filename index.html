@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scrapbook Kenangan Kita ✨</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="slide-login" id="halamanLogin">
+        <h2>Hai Kamu ✨</h2>
+        <p style="color: #666; font-size: 14px; margin-bottom: 25px;">Masukkan nama dan usiamu buat lihat isinya!</p>
+        
+        <form onsubmit="pindahSlide(event)">
+            <div class="input-group">
+                <label for="namaInput">Nama Panggilan:</label>
+                <input type="text" id="namaInput" placeholder="Contoh: Sura" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="usiaInput">Usia (Tahun):</label>
+                <input type="number" id="usiaInput" min="16" max="23" placeholder="Contoh: 18" required>
+            </div>
+            
+            <button type="submit" class="btn-masuk">Buka Scrapbook 📂</button>
+        </form>
+    </div>
+
+    <div class="slide-scrapbook" id="halamanScrapbook">
+        <h1 id="sapaanTeman">Halo, [Nama]! 👋</h1>
+        <p class="sub-title">Ga kerasa ya kamu udah <span id="usiaTeman">0</span> tahun, dan ini koleksi plenger grup lemon²s kita, hehe~</p>
+        
+        <div class="gallery-container">
+            <div class="polaroid-frame photo-1"><div class="photo-placeholder"><img src="foto1.jpg"></div><div class="caption">ini dewa atau biasa disapa wawa/wok/lin. dia ceria, murah senyum, tapi sering kena ragebait wkwk, hobinya foto pemandangan sekitar📸 dia pernah makan ayam setengah ekor(kasian ya udh setengah, ekornya pula 😭) </div></div>
+            <div class="polaroid-frame photo-2"><div class="photo-placeholder"><img src="foto2.jpg"></div><div class="caption">ini exel atau biasa disapa aceng/selsel. sifatnya ga jauh beda ama yg diatas, hobinya main footballmanager non stop (stop kalo mati lampu). sekarang lagi bahagia dpt tim india dihok wkwk (frustasi dia wak😂)</div></div>
+            <div class="polaroid-frame photo-3"><div class="photo-placeholder"><img src="foto3.jpg"></div><div class="caption">ini maple atau biasa disapa mapmap. dia agak pendiam, hemat energi, tapi kalo udah jam rawan bisa paling semangat. hobinya baca manga, ngedit, atau daily gensin. pendiam gini aslinya boss mafia (infokan besi terdekat🤑)</div></div>
+            <div class="polaroid-frame photo-4"><div class="photo-placeholder"><img src="foto4.png"></div><div class="caption">ini mori atau biasa disapa mormor. dia yg paling extrovert digrup ini, suka momoyo, suka kpop apalagi seonghyun, kadang ngambek kalo kena ragebait. hobinya kejedot tembok waktu tido wkwk😀✌🥀 </div></div>
+            <div class="polaroid-frame photo-5"><div class="photo-placeholder"><img src="foto5.jpg"></div><div class="caption">ini noir atau biasa disapa pak tuwa/batman bandung. dia agak pendiam juga, suka menyimak, atau klakson soundboard lalu menghilang. hobinya mukbang sambil nyimak (lengah dikit piring dimakan tuh🫪) </div></div>
+            <div class="polaroid-frame photo-6"><div class="photo-placeholder"><img src="foto6.jpg"></div><div class="caption">ini chaerin atau bisa disapa chae/rin. tidak banyak yg diketahui tentang beliau ini karna beliau sangat misterius (pict dari noir wkwk🤭)</div></div>
+            <div class="polaroid-frame photo-7"><div class="photo-placeholder">
+              <img src="foto7.jpg" alt="Foto 7"></div>
+              <div class="caption">ini sura atau biasa disapa sursur/ra. ketuwa plenger ini, bisa semangat tapi paling boros energi, ngamuk kalo dipanggil tuwa. hobinya ragebait (target fav mori/lin😹) dan suka nyampurin makanan (mie x astor). ga suka dipanggil om kecuali sama ponakan (padahal dia paling tuwa🗿)</div></div>
+            
+            <div class="polaroid-frame photo-8"> <div class="photo-placeholder">
+                    <img src="foto8.webp" alt="Foto 8">
+                </div>
+                <div class="caption"> bonus meme 😹</div>
+</div>
+
+        </div>
+
+        <br><br>
+        <button class="btn-kembali" onclick="kembaliLogin()">⬅ Keluar</button>
+        <button class="btn-lanjut" onclick="pindahKeSurat()">Lanjut Baca Surat 💌</button>
+    </div>
+
+    <div class="slide-surat" id="halamanSurat">
+        <div class="memo-card">
+            <div class="pin-lucu">📌</div>
+            <h3>Dear Friend, <span id="namaTemanSurat">Bestie</span> ✨</h3>
+            <div class="garis-memo"></div>
+            <p class="isi-surat">
+                Makasih ya udah mau mampir dan ngeliat scrapbook mini ini! Makasih juga buat semua obrolan seru, ngakak bareng, dukungan dan waktu yang udah kita habisin bersama secara online selama ini. Meskipun jarak kita jauh, semoga pertemanan kita tetap awet ya! dan harapan ku semoga suatu saat nanti kita semua bisa bertemu secara langsung! Selalu jaga kesehatan kalian ya! Keep awesome!💖
+        </div>
+
+        <br>
+        <button class="btn-kembali" onclick="kembaliKeScrapbook()">⬅ Kembali ke Foto</button>
+    </div>
+
+    <audio id="musikScrapbook" src="lagu.mp3" loop></audio>
+
+    <div class="musik-container-btn">
+        <button id="tombolMusik" class="musik-btn" onclick="aturMusik()" title="Play/Pause">🎵</button>
+        <button id="tombolUlang" class="musik-btn btn-ulang" onclick="ulangMusik()" title="Ulang dari Awal">🔄</button>
+    </div>
+
+    <script src="script.js"></script>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
